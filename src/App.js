@@ -19,6 +19,13 @@ import "./pages/Cartpage.css";
 import './pages/About.css';
 import Wishlist from './pages/Wishlist';
 import './pages/Wishlist.css';
+import ProductUpload from './pages/Upload';
+import './pages/Upload.css';
+import FetchProduct from './pages/FetchProduct';
+import './pages/FetchProduct.css';
+import EditProduct from './pages/EditProduct';
+
+
 
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 
@@ -36,6 +43,11 @@ function App() {
           <Route path="/about" element={<About />} />
           <Route path="/cartpage" element={<Cartpage />} />
           <Route path="/wishlist" element={<Wishlist />} />
+          <Route path="/productUpload" element={<ProductUpload />} />
+          <Route path="/FetchProduct" element={<FetchProduct />} />
+          <Route path="/edit/:id" element={<EditProduct />} />
+
+
         </Routes>
 
         <Footer />

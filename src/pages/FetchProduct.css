@@ -1,0 +1,66 @@
+
+.fetch-product-container {
+    width: 95%;
+    max-width: 1200px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    overflow-x: auto;
+    font-family: Arial, sans-serif;
+}
+
+.fetch-product-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.fetch-product-container table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.fetch-product-container th {
+    background: #007bff;
+    color: white;
+}
+
+.fetch-product-container th,
+.fetch-product-container td {
+    padding: 15px;
+    border: 1px solid #ddd;
+}
+
+.fetch-product-container img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.fetch-product-container .price {
+    font-weight: bold;
+    color: green;
+}
+
+.fetch-product-container button {
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100px;
+    font-size: 15px;
+}
+
+.fetch-product-container .edit {
+    background: #28a745;
+}
+
+.fetch-product-container .delete {
+    background: #dc3545;
+}
